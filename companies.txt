@@ -1,0 +1,5 @@
+amazon.com
+apple.com
+netflix.com
+shopify.com
+airbnb.com
